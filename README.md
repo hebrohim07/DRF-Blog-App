@@ -63,17 +63,25 @@ http://127.0.0.1:8000/
 
 API Endpoints
 
-Endpoint	        Method	Description                 Auth Required?
-/api/register/	    POST	Register a new user	        No
+Endpoint	       
 
-/api/token/	        POST	Obtain JWT token	          No
-/api/token/refresh/	POST	Refresh JWT token	          No
-/api/posts/	        GET	    List all posts	          No
-/api/posts/     	  POST	Create a new post	          Yes
-/api/posts/{id}/	  GET	  Retrieve a specific post	  No
-/api/posts/{id}/	  PUT	    Full update of a post	    Yes
-/api/posts/{id}/	  PATCH	Partial update of a post	  Yes
-/api/posts/{id}/	  DELETE	Delete a post	            Yes
+/api/register/	    
+
+/api/token/	    
+
+/api/token/refresh/	
+
+/api/posts/	   
+
+/api/posts/  
+
+/api/posts/{id}/	
+
+/api/posts/{id}/	
+
+/api/posts/{id}/	
+
+/api/posts/{id}/	  
 
 
 Testing the API
@@ -82,4 +90,4 @@ Use Postman for requests.
 Include Authorization: Bearer <your_token> for protected endpoints.
 
 Ensure trailing slashes / in URLs for PATCH, PUT, DELETE requests to avoid runtime errors.
->>>>>>> 06a65ea... Initial commit: DRF-Blog-App
+
