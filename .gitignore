@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.mo
+*.sqlite3
+
+# Ignore migrations
+*/migrations/
+!*/migrations/__init__.py
+
+# Virtual environment
+venv/
+env/
+.venv/
+benv/
